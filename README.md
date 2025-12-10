@@ -1,70 +1,176 @@
-# Getting Started with Create React App
+# Revista Caras
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyecto de desarrollo de un sitio web para revista (revista digital) — “Revista Caras”.  
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🧰 Tecnologías utilizadas
 
-### `npm start`
+- TypeScript  
+- HTML  
+- CSS
+- Styled-components 
+- React
+- Bootstrap
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📁 Estructura del proyecto
 
-### `npm test`
+📦public
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+ ┣ 📜index.html
+ 
+ ┣ 📜manifest.json
+ 
+ ┗ 📜robots.txt
 
-### `npm run build`
+ 📦src
+ 
+ ┣ 📂assets
+ 
+ ┃ ┣ 📂ImagenesUsuarios
+ 
+ ┃ ┃ ┣ 📜close-up-smiley-man-taking-selfie.jpg
+ 
+ ┃ ┃ ┣ 📜medium-shot-smiley-man-with-backpack.jpg
+ 
+ ┃ ┃ ┣ 📜outdoor-shot-young-caucasian-man-with-beard-relaxing-open-air-surrounded-by-beautiful-mountain-setting-rainforest.jpg
+ 
+ ┃ ┃ ┣ 📜portrait-smiling-blonde-woman.jpg
+ 
+ ┃ ┃ ┣ 📜portrait-young-woman-taking-selfies-while-standing-outdoors-street.jpg
+ 
+ ┃ ┃ ┗ 📜young-woman-posing-outdoor-field.jpg
+ 
+ ┃ ┣ 📜Logo 1.png
+ 
+ ┃ ┣ 📜Logo 2.png
+ 
+ ┃ ┗ 📜Logo-Caras.png
+ 
+ ┣ 📂components
+ 
+ ┃ ┣ 📂Beneficios
+ 
+ ┃ ┃ ┣ 📂TarjetaBeneficios
+ 
+ ┃ ┃ ┃ ┗ 📜TarjetaBeneficios.tsx
+ 
+ ┃ ┃ ┗ 📜Beneficios.tsx
+ 
+ ┃ ┣ 📂Footer
+ 
+ ┃ ┃ ┗ 📜Footer.tsx
+ 
+ ┃ ┣ 📂Formulario
+ 
+ ┃ ┃ ┗ 📜Formulario.tsx
+ 
+ ┃ ┣ 📂Header
+ 
+ ┃ ┃ ┗ 📜Header.tsx
+ 
+ ┃ ┗ 📂Testimonios
+ 
+ ┃ ┃ ┣ 📂TarjetaTesminio
+ 
+ ┃ ┃ ┃ ┗ 📜TarjetaTestimonio.tsx
+ 
+ ┃ ┃ ┗ 📜Testimonios.tsx
+ 
+ ┣ 📂fonts
+ 
+ ┃ ┣ 📜Barlow-bold.ttf
+ 
+ ┃ ┣ 📜Barlow-light.ttf
+ 
+ ┃ ┗ 📜Playfair-display-Regular.ttf
+ 
+ ┣ 📂hooks
+ 
+ ┃ ┗ 📜useSuscripcionForm.ts
+ 
+ ┣ 📂styles
+ 
+ ┃ ┣ 📜GlobalStyles.ts
+ 
+ ┃ ┗ 📜theme.ts
+ 
+ ┣ 📂types
+ 
+ ┃ ┣ 📜assets.d.ts
+ 
+ ┃ ┣ 📜declarations.d.ts
+ 
+ ┃ ┣ 📜fonts.d.ts
+ 
+ ┃ ┗ 📜styled.d.ts
+ 
+ ┣ 📜App.tsx
+ 
+ ┗ 📜index.tsx
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Cómo empezar / Usar localmente
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/LRGaliciaBenitez/revista_caras.git
+   
+2. Accede al directorio:
 
-### `npm run eject`
+  cd revista_caras
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Instala dependencias:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+4. Inicia en modo desarrollo:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+  npm start
+  
+  Esto levantará un servidor local donde puedes ver la revista en tu navegador (normalmente en http://localhost:3000).
 
-## Learn More
+## 💡 Qué ofrece actualmente
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+ -Estructura de proyecto modular con frontend moderno (TypeScript + HTML/CSS).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+ -Carpeta pública para assets estáticos y carpeta fuente para lógica y componentes.
 
-### Code Splitting
+ -Setup con npm para desarrollo y build de producción.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+ -Base sobre la cual extender con: artículos, páginas dinámicas, rutas, estilos personalizados, etc.
 
-### Analyzing the Bundle Size
+ -Sección de opiniones de los suscriptores sobre el servicio
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+ -Diseño responsivo
 
-### Making a Progressive Web App
+## 🧪 Posibles mejoras / Próximos pasos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+ -Añadir contenido real: artículos, secciones, metadata, rutas de páginas, navegación.
 
-### Advanced Configuration
+ -Integrar un CMS o backend para administrar entradas de revista.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+ -Soporte para paginación, filtros o categorías de artículos.
 
-### Deployment
+ -Añadir SEO: metadata, títulos, descripciones, Open Graph.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+ -Implementar internacionalización, dark mode, accesibilidad.
 
-### `npm run build` fails to minify
+## 📄 Licencia & Créditos
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Este proyecto está disponible para uso libre.
+
+Creado por Luis Galicia.
+
+Si deseas contribuir, mejorar o expandirlo:
+
+ -Haz un fork
+
+ -Realiza tus cambios
+
+ -Envía un pull request
+
+¡Gracias por revisar el proyecto!
