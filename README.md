@@ -107,10 +107,24 @@ Proyecto de desarrollo de un sitio web para revista (revista digital) — “Rev
  
  ┃ ┗ 📜styled.d.ts
  
+ ┣ 📂__tests__
+ 
+ ┃ ┣ 📜Beneficios.test.tsx
+ 
+ ┃ ┣ 📜Formulario.test.tsx
+ 
+ ┃ ┣ 📜TarjetaBeneficios.test.tsx
+ 
+ ┃ ┣ 📜TarjetaTestimonio.test.tsx
+ 
+ ┃ ┣ 📜Testimonios.test.tsx
+ 
+ ┃ ┗ 📜useSuscripcionForm.test.ts
+ 
  ┣ 📜App.tsx
  
  ┗ 📜index.tsx
-
+ 
 ---
 
 ## 🚀 Cómo empezar / Usar localmente
