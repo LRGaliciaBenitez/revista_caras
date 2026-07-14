@@ -46,7 +46,10 @@ const TarjetaTestimonio: React.FC<props> = ( {srcImg, nombre, testimonio} ) => {
   return (
     <Tarjeta>
         <Container>
-            <Imagen src={srcImg} />
+            <Imagen 
+                src={srcImg} 
+                alt={nombre}
+            />
             <Tiyulo>{nombre}</Tiyulo>
         </Container>
         <Texto>{testimonio}</Texto>

@@ -56,13 +56,13 @@ const Footer = () => {
         <IMG src={logo} alt="Logo Caras" />
         <ContainerIcons>
             <Anchor href="https://www.facebook.com/revistacaras" target="_blank" rel="noopener noreferrer">
-                <Icon className="bi bi-facebook"></Icon>
+                <Icon aria-label="Facebook" className="bi bi-facebook"></Icon>
             </Anchor>
             <Anchor href="https://www.instagram.com/revistacaras/" target="_blank" rel="noopener noreferrer">
-                <Icon className="bi bi-instagram"></Icon>
+                <Icon aria-label="Instagram" className="bi bi-instagram"></Icon>
             </Anchor>
             <Anchor href="https://twitter.com/revistacaras" target="_blank" rel="noopener noreferrer">
-                <Icon className="bi bi-twitter"></Icon>
+                <Icon aria-label="Twitter" className="bi bi-twitter"></Icon>
             </Anchor>
         </ContainerIcons>
         <Text>© 2024 Revista Caras. Todos los derechos reservados.</Text>

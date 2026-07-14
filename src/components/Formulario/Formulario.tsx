@@ -69,7 +69,7 @@ const Formulario = () => {
                 value={formData.email}
                 onChange={handleChange}
             />
-            <Boton type="submit">Suscribirse</Boton>
+            <Boton aria-label="Suscribirse" type="submit">Suscribirse</Boton>
             <TextoInfo style={{visibility: enviado ? "visible" : "hidden"}}>¡Formulario enviado!</TextoInfo>
         </FormContainer>
     )
